@@ -1,5 +1,6 @@
 # jlas-Stegnolab
-For Digital forensic course
+For Digital forensic and incident course led by jeffrey lanyon
+https://drive.google.com/drive/folders/1vwyzi4c7JQ6sF945KhZre6l83l-e9VqK?usp=sharing
 Install
 Use Python 3.10 or newer in the project root. Dependency installation normally needs a package index. Application operations run offline.
 
