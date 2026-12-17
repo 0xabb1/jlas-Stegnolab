@@ -7,7 +7,7 @@ jlas-Stegnolab is jeffreylanyon-abhisheksinghlab
 Install
 Use Python 3.10 or newer in the project root. Dependency installation normally needs a package index. Application operations run offline.
 
-macOS and Linux
+macOS, Linux and windows
 
 python3 -m venv .venv
 source .venv/bin/activate
