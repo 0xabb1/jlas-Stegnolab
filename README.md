@@ -65,4 +65,4 @@ python -m pytest -q
 python -m unittest discover -s tests -v
 python -m ruff check .
 python -m ruff format --check .
-The two Python test runners exercise the same cases. See desktop verification for the TypeScript and Rust checks. The Phase 1 review records the baseline, changes and local verification. See engineering instructions, architecture, decisions, security, cryptography, steganography, forensic interpretation, research, roadmap and changes.
+The two Python test runners exercise the same cases. See desktop verification for the TypeScript and Rust checks. The Phase 1 review records the baseline, changes and local verification. See engineering instructions, architecture, decisions, security, cryptography, steganography, forensic interpretation, research, roadmap and changes...
